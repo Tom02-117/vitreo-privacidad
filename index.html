@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitreo OS · Política de privacidad / Privacy Policy</title>
+<meta name="description" content="Política de privacidad del launcher Vitreo OS para Android. Privacy policy for the Vitreo OS Android launcher.">
+<style>
+  :root { color-scheme: light dark; --ink:#1d1d1f; --muted:#5f6368; --bg:#f6f7f9; --card:#fff; --line:#e3e5e8; --accent:#2f7d6d; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f2f2f4; --muted:#a6a9ad; --bg:#111214; --card:#1b1c1f; --line:#2c2e32; --accent:#6cc9b3; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { margin-bottom: 24px; }
+  h1 { font-size: 1.9rem; line-height:1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.2rem; margin: 28px 0 8px; }
+  h3 { font-size: 1rem; margin: 18px 0 4px; }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 22px; }
+  .meta { color: var(--muted); font-size: .95rem; }
+  .lang { display:flex; gap:10px; margin: 14px 0 0; }
+  .lang a { padding: 6px 14px; border:1px solid var(--line); border-radius: 999px; text-decoration:none; color:var(--ink); background:var(--card); }
+  section.policy { background: var(--card); border:1px solid var(--line); border-radius: 18px; padding: 8px 24px 20px; margin-top: 24px; }
+  .summary { border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; margin: 16px 0; }
+  a { color: var(--accent); }
+  code { font-size: .9em; }
+  footer { color: var(--muted); font-size: .9rem; margin-top: 28px; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Vitreo OS</h1>
+  <div class="meta">Política de privacidad · Privacy Policy</div>
+  <nav class="lang"><a href="#es">Español</a><a href="#en">English</a></nav>
+</header>
+
+<!-- ============================ ESPAÑOL ============================ -->
+<section class="policy" id="es" lang="es">
+<h2>Política de privacidad</h2>
+<p class="meta">Última actualización: 10 de diciembre de 2026</p>
+
+<div class="summary">
+<p><strong>En resumen:</strong> Vitreo OS es una pantalla de inicio (launcher) para Android que funciona por completo en tu teléfono. La app no tiene permiso de acceso a Internet, así que no puede enviar ningún dato fuera de tu dispositivo. No tiene cuentas, publicidad, analíticas ni rastreadores, y no recopila, vende ni comparte datos personales.</p>
+</div>
+
+<p>Esta política explica qué información usa Vitreo OS (en adelante, «Vitreo» o «la app», paquete <code>dev.tom.liquidglasslauncher</code>), para qué la usa y dónde se guarda.</p>
+
+<h3>1. Datos que recopilamos</h3>
+<p>Ninguno. Vitreo no recopila datos personales ni los transmite a sus desarrolladores ni a terceros. La app no declara el permiso <code>INTERNET</code> y no incluye SDK de analíticas, informes de errores, publicidad ni redes sociales.</p>
+
+<h3>2. Información que la app usa solo en tu dispositivo</h3>
+<p>Para funcionar como pantalla de inicio, Vitreo usa la siguiente información. Todo se procesa y se guarda solo en el almacenamiento privado de la app en tu teléfono.</p>
+<ul>
+  <li><strong>Lista de apps instaladas</strong> (permiso <code>QUERY_ALL_PACKAGES</code>): para mostrar tus apps en Inicio y en la Biblioteca, buscarlas, abrirlas, mostrar sus iconos y organizarlas en carpetas. Es la función principal de un launcher.</li>
+  <li><strong>Tu configuración</strong>: distribución de Inicio, carpetas, dock, estilo de iconos, ajustes, la app de música elegida, la app de calendario elegida y las apps que proteges con huella. Se guarda en el almacenamiento privado de la app.</li>
+  <li><strong>Fondo de pantalla</strong> (permiso <code>SET_WALLPAPER</code> y, en Android 11 o posterior, «Acceso a todos los archivos» si lo concedes): Vitreo lee el fondo de pantalla actual del sistema para dibujar el efecto de vidrio, y puede establecer como fondo una imagen que tú elijas. Guarda una copia del fondo (y una versión desenfocada) en su almacenamiento privado. Vitreo no lee, explora ni modifica ningún otro archivo de tu dispositivo, aunque tengas concedido ese acceso.</li>
+  <li><strong>Imágenes que eliges</strong>: cuando eliges un fondo, Vitreo usa el selector de fotos de Android y solo recibe la imagen que seleccionas.</li>
+  <li><strong>Copias de seguridad</strong>: si usas «Exportar configuración», Vitreo crea un archivo <code>.lglbackup</code> en la ubicación que tú elijas, con tus ajustes, la distribución de Inicio, la selección de música y el fondo elegido. Ese archivo es tuyo; Vitreo no lo envía a ningún sitio. La copia de seguridad automática de Android en la nube está desactivada para esta app.</li>
+</ul>
+
+<h3>3. Acceso a notificaciones (opcional)</h3>
+<p>Si activas «Vitreo · Música y avisos protegidos» en los ajustes de Android, Vitreo usa el servicio de escucha de notificaciones solo para:</p>
+<ul>
+  <li><strong>Controles de música</strong>: leer la sesión multimedia activa (título, artista, carátula y estado de reproducción) para mostrar y controlar el widget de música en Inicio.</li>
+  <li><strong>Globos de notificación</strong> (si los activas): saber qué apps tienen notificaciones pendientes, para mostrar un punto en su icono. Solo se usa el nombre del paquete de la app.</li>
+  <li><strong>Apps protegidas</strong>: retirar las notificaciones de las apps que proteges con huella y sustituirlas por un aviso genérico que no nombra la app. Las notificaciones retenidas se guardan solo en memoria, nunca se escriben en disco y desaparecen al cerrarse el proceso. Las llamadas y alarmas no se ocultan.</li>
+</ul>
+<p>Vitreo no guarda el contenido de tus notificaciones, no lo registra ni lo transmite. Puedes retirar este acceso cuando quieras en los ajustes de Android.</p>
+
+<h3>4. Servicio de accesibilidad (opcional)</h3>
+<p>Vitreo incluye un servicio de accesibilidad, «Vitreo · Tocar dos veces para bloquear», que se usa <strong>únicamente</strong> para bloquear la pantalla cuando tocas dos veces un espacio vacío de Inicio, igual que el botón de encendido, para que el desbloqueo con huella siga funcionando.</p>
+<ul>
+  <li>El servicio <strong>no lee el contenido de la pantalla</strong> (está configurado con <code>canRetrieveWindowContent="false"</code>).</li>
+  <li>No recibe eventos de accesibilidad, no observa lo que escribes ni lo que haces en otras apps, y no realiza ninguna otra acción.</li>
+  <li>No recopila ni comparte ningún dato.</li>
+</ul>
+<p>Solo se activa si tú lo habilitas en los ajustes de accesibilidad de Android, y puedes desactivarlo en cualquier momento. Si desactivas la función en Vitreo, el servicio se apaga.</p>
+
+<h3>5. Otros permisos</h3>
+<ul>
+  <li><strong>Biometría</strong> (<code>USE_BIOMETRIC</code>): para pedir tu huella antes de abrir una app protegida. La verificación la hace Android; Vitreo nunca recibe ni guarda datos biométricos.</li>
+  <li><strong>Bloqueo de apps del sistema</strong> (<code>LOCK_APPS</code>, Android 16 o posterior): para mostrar y cambiar el bloqueo nativo de Android de una app cuando tú lo pides.</li>
+  <li><strong>Mostrar notificaciones</strong> (<code>POST_NOTIFICATIONS</code>): solo para el aviso genérico «Aviso de una app protegida».</li>
+  <li><strong>Desinstalar apps</strong> (<code>REQUEST_DELETE_PACKAGES</code>): para el atajo «Desinstalar»; Android siempre pide tu confirmación.</li>
+</ul>
+
+<h3>6. Widgets de otras apps</h3>
+<p>Vitreo puede mostrar en Inicio widgets que proporcionan otras apps. El contenido de esos widgets lo genera y lo gestiona la app que los proporciona, según su propia política de privacidad. Vitreo solo los muestra.</p>
+
+<h3>7. Compartir datos con terceros</h3>
+<p>Vitreo no comparte, vende ni transfiere datos a terceros. Cuando abres otra app desde Vitreo (por ejemplo, tu app de correo al pulsar «Contáctenos»), esa app se rige por su propia política.</p>
+
+<h3>8. Conservación y eliminación</h3>
+<p>Toda la información descrita se guarda solo en tu dispositivo. Puedes borrarla en cualquier momento desde Ajustes de Android › Apps › Vitreo OS › Almacenamiento › Borrar datos, o desinstalando la app. Los archivos de copia de seguridad que exportes los gestionas tú.</p>
+
+<h3>9. Seguridad</h3>
+<p>Los datos de la app se guardan en su almacenamiento privado, protegido por el sistema de permisos de Android, al que otras apps no pueden acceder.</p>
+
+<h3>10. Menores</h3>
+<p>Vitreo no está dirigida a menores de 13 años y no recopila datos de ningún usuario, incluidos los menores.</p>
+
+<h3>11. Cambios en esta política</h3>
+<p>Si esta política cambia, publicaremos la nueva versión en esta misma página con una nueva fecha de actualización. Si una versión futura de Vitreo empezara a recopilar datos, lo indicaríamos aquí antes de hacerlo.</p>
+
+<h3>12. Contacto</h3>
+<p>Si tienes preguntas sobre esta política, escribe a <a href="mailto:cuadradoherrerathomas@gmail.com">cuadradoherrerathomas@gmail.com</a>.</p>
+</section>
+
+<!-- ============================ ENGLISH ============================ -->
+<section class="policy" id="en" lang="en">
+<h2>Privacy Policy</h2>
+<p class="meta">Last updated: December 10, 2026</p>
+
+<div class="summary">
+<p><strong>In short:</strong> Vitreo OS is an Android home screen (launcher) that runs entirely on your phone. The app has no internet permission, so it cannot send any data off your device. It has no accounts, ads, analytics or trackers, and it does not collect, sell or share personal data.</p>
+</div>
+
+<p>This policy explains what information Vitreo OS ("Vitreo" or "the app", package <code>dev.tom.liquidglasslauncher</code>) uses, why, and where it is stored.</p>
+
+<h3>1. Data we collect</h3>
+<p>None. Vitreo does not collect personal data or transmit it to its developers or to third parties. The app does not declare the <code>INTERNET</code> permission and includes no analytics, crash reporting, advertising or social SDKs.</p>
+
+<h3>2. Information the app uses only on your device</h3>
+<p>To work as a home screen, Vitreo uses the following information. All of it is processed and stored only in the app's private storage on your phone.</p>
+<ul>
+  <li><strong>List of installed apps</strong> (<code>QUERY_ALL_PACKAGES</code> permission): to show your apps on the Home screen and in the Library, search them, open them, show their icons and organize them into folders. This is the core function of a launcher.</li>
+  <li><strong>Your setup</strong>: Home layout, folders, dock, icon style, settings, chosen music app, chosen calendar app and the apps you protect with your fingerprint. Stored in the app's private storage.</li>
+  <li><strong>Wallpaper</strong> (<code>SET_WALLPAPER</code> permission and, on Android 11 or later, "All files access" if you grant it): Vitreo reads the current system wallpaper to draw its glass effect, and can set an image you choose as your wallpaper. It keeps a copy of the wallpaper (and a blurred version) in its private storage. Vitreo does not read, browse or modify any other file on your device, even when that access is granted.</li>
+  <li><strong>Images you pick</strong>: when you choose a wallpaper, Vitreo uses Android's photo picker and only receives the image you select.</li>
+  <li><strong>Backups</strong>: if you use "Export configuration", Vitreo writes a <code>.lglbackup</code> file to a location you choose, containing your settings, Home layout, music selection and chosen wallpaper. That file is yours; Vitreo does not send it anywhere. Android's automatic cloud backup is disabled for this app.</li>
+</ul>
+
+<h3>3. Notification access (optional)</h3>
+<p>If you turn on "Vitreo · Música y avisos protegidos" in Android settings, Vitreo uses the notification listener service only to:</p>
+<ul>
+  <li><strong>Music controls</strong>: read the active media session (title, artist, artwork and playback state) to show and control the music widget on Home.</li>
+  <li><strong>Notification badges</strong> (if you turn them on): know which apps have pending notifications, to show a dot on their icon. Only the app's package name is used.</li>
+  <li><strong>Protected apps</strong>: withdraw notifications from apps you protect with your fingerprint and replace them with a generic notice that does not name the app. Withheld notifications are kept in memory only, never written to disk, and are gone when the process ends. Calls and alarms are never hidden.</li>
+</ul>
+<p>Vitreo does not store, log or transmit the content of your notifications. You can revoke this access at any time in Android settings.</p>
+
+<h3>4. Accessibility service (optional)</h3>
+<p>Vitreo includes an accessibility service, "Vitreo · Tocar dos veces para bloquear" (double tap to lock), used <strong>only</strong> to lock the screen when you double-tap an empty area of the Home screen, just like the power button, so fingerprint unlock keeps working.</p>
+<ul>
+  <li>The service <strong>does not read screen content</strong> (it is configured with <code>canRetrieveWindowContent="false"</code>).</li>
+  <li>It receives no accessibility events, does not observe what you type or do in other apps, and performs no other action.</li>
+  <li>It does not collect or share any data.</li>
+</ul>
+<p>It only runs if you enable it in Android's accessibility settings, and you can turn it off at any time. Turning the feature off in Vitreo also switches the service off.</p>
+
+<h3>5. Other permissions</h3>
+<ul>
+  <li><strong>Biometrics</strong> (<code>USE_BIOMETRIC</code>): to ask for your fingerprint before opening a protected app. Android performs the check; Vitreo never receives or stores biometric data.</li>
+  <li><strong>System app lock</strong> (<code>LOCK_APPS</code>, Android 16 or later): to show and change Android's own app lock for an app when you ask.</li>
+  <li><strong>Post notifications</strong> (<code>POST_NOTIFICATIONS</code>): only for the generic "protected app notice".</li>
+  <li><strong>Uninstall apps</strong> (<code>REQUEST_DELETE_PACKAGES</code>): for the "Uninstall" shortcut; Android always asks you to confirm.</li>
+</ul>
+
+<h3>6. Widgets from other apps</h3>
+<p>Vitreo can show widgets provided by other apps on the Home screen. The content of those widgets is produced and handled by the app that provides them, under its own privacy policy. Vitreo only displays them.</p>
+
+<h3>7. Sharing with third parties</h3>
+<p>Vitreo does not share, sell or transfer data to third parties. When you open another app from Vitreo (for example, your email app when you tap "Contact us"), that app is governed by its own policy.</p>
+
+<h3>8. Retention and deletion</h3>
+<p>All the information described above stays on your device. You can delete it at any time from Android Settings › Apps › Vitreo OS › Storage › Clear data, or by uninstalling the app. Backup files you export are managed by you.</p>
+
+<h3>9. Security</h3>
+<p>The app's data is kept in its private storage, protected by Android's permission system, which other apps cannot access.</p>
+
+<h3>10. Children</h3>
+<p>Vitreo is not directed at children under 13 and does not collect data from any user, including children.</p>
+
+<h3>11. Changes to this policy</h3>
+<p>If this policy changes, the new version will be posted on this page with a new "last updated" date. If a future version of Vitreo were to start collecting data, it would be stated here before that happens.</p>
+
+<h3>12. Contact</h3>
+<p>If you have questions about this policy, write to <a href="mailto:cuadradoherrerathomas@gmail.com">cuadradoherrerathomas@gmail.com</a>.</p>
+</section>
+
+<footer>Vitreo OS</footer>
+</main>
+</body>
+</html>
